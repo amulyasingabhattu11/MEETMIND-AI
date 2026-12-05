@@ -31,8 +31,4 @@ MeetMind AI is an intelligent meeting assistant that:
 3. Create `.env` file with `REACT_APP_GEMINI_KEY=your_key`
 4. Run `npm start`
 
-## 👤 Team
-- **Amulya Singabhattu** — Solo Developer (Frontend + AI Integration)
 
-## 🏆 Hackathon
-Microsoft Build AI Hackathon 2026 — Theme: AI at Work: Productivity & Teamwork Reimagined
